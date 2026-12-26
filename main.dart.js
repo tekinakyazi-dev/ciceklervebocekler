@@ -51692,7 +51692,7 @@ r=A.a8("E-posta, telefon numaras\u0131 ya da konum istenmez. Yazd\u0131\u011f\u0
 l=a1.b!=null?"Denemeden \xe7\u0131k":"Ayr\u0131l ve bilgilerimi sil"
 p.push(new A.e5(A.bt(A.b([r,B.e0,A.le(!1,a,B.fa,l,new A.ayP(a1,a3,q),A.jJ(a,a,a,a,a,a,a,a,a,B.dD,a,a,a,B.ak,a,a,a,a,a,a,a))],o),B.W,B.o,B.r),B.fr,B.i,a,a))
 p.push(B.h6)
-p.push(A.a8("S\xfcr\xfcm 1.0.13",a,a,a,A.af(a,a,B.H,a,a,a,a,a,a0,a,a,13.5,a,a,B.n,a,1.4,!0,a,a,a,a,a,a,a,a),B.cR,a))
+p.push(A.a8("S\xfcr\xfcm 1.0.15",a,a,a,A.af(a,a,B.H,a,a,a,a,a,a0,a,a,13.5,a,a,B.n,a,1.4,!0,a,a,a,a,a,a,a,a),B.cR,a))
 p.push(B.h6)
 return A.F4(!1,p,a,new A.ayQ(q,s,a2),s)}}
 A.ayM.prototype={
